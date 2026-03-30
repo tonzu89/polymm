@@ -1,0 +1,5 @@
+py-clob-client
+aiogram
+python-dotenv
+pydantic
+web3>=6.14,<8
